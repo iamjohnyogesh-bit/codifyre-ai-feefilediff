@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "feefilediff"
+version = "1.0.0"
+description = "Diff two fee schedules: per-code rate changes, codes added or dropped, and the dollar impact at your volume. Codifyre AI."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Yogesh Ramasubbu"}]
+keywords = ["revenue-cycle-management", "fee-schedule", "contracting", "healthcare", "pricing"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Office/Business",
+]
+dependencies = []
+
+[project.scripts]
+feefilediff = "feefilediff.cli:main"
+
+[tool.setuptools]
+packages = ["feefilediff"]
